@@ -1,0 +1,75 @@
+@if(!isLastItem){
+<div
+  class="h-[400px] border-b-6 bg-white rounded-lg  border text-[#3F3F3F] border-gray-200 py-6 px-4 relative"
+  [style.border-bottom-color]="getBorderColor()"
+>
+  <div class="flex justify-end items-start mb-">
+    <input
+      type="checkbox"
+      class="w-4 h-4 text-primary bg-white border-2 border-primary rounded focus:ring-primary focus:ring-2 accent-primary"
+      [checked]="isSelected"
+      (change)="onSelectionChange($event)"
+    />
+  </div>
+  <div class="flex justify-between items-start mb-4 mt-8">
+    <div>
+      <h3 class="text-lg font-bold">{{ nameProduct }}</h3>
+      <p class="text-sm">#{{ numberProduct }}</p>
+    </div>
+  </div>
+
+  <hr class="border-gray-200 border-1 mb-4" />
+
+  <div class="mb-6 mt-8">
+    <p class="text-lg font-bold">Ya cuentas con:</p>
+    <p class="text-lg text-primary">
+      {{ balanceProduct | currencyFormat }}
+    </p>
+  </div>
+
+  <div class="bg-gray-100 p-4 relative mt-15">
+    <p>{{ detaildProduct }}</p>
+    <img
+      [src]="logo"
+      alt="smile"
+      class="absolute -top-3 left-1/2 -translate-x-1/2 w-6 h-6"
+    />
+  </div>
+</div>
+}@else{
+<div
+  class="border-b-6 friend-container rounded-lg  border text-[#3F3F3F] border-gray-200 py-6 px-4 relative"
+  [style.border-bottom-color]="getBorderColor()"
+>
+  <div class="h-[346px] flex flex-col items-center">
+    <img
+      src="assets/icons/Icon-medal.svg"
+      alt="estrella"
+      class="w-12 h-12 absolute top-0 left-5"
+    />
+
+    <div class="flex flex-col items-end justify-end w-full">
+      <span
+        class="bg-[#FEA900] mb-1 text-white text-xs font-bold px-3 py-1 rounded"
+        >Productos recomendados</span
+      >
+    </div>
+
+    <div class="mb-4 w-full px-4 mt-5 ">
+      <h3 class="text-xl font-bold text-[#3F3F3F] leading-tight">
+        ¡Conoce nuevos productos<br />
+        de ahorro e inversión para
+      </h3>
+      <span class="block text-[#FEA900] text-xl font-bold mt-1 mb-2"
+        >Conocer sobrino!</span
+      >
+      <button
+        class="bg-[#00C853] hover:bg-[#00b34a] text-white mt-3 py-2 px-6 rounded-full text-md shadow-md transition-colors"
+        type="button"
+      >
+        EXPLORA AHORA
+      </button>
+    </div>
+  </div>
+</div>
+}

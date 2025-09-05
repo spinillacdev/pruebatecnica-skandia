@@ -1,0 +1,73 @@
+<nav class="fixed left-0 top-16 h-[calc(100vh-4rem)] bg-gray-secondary flex flex-col gap-2 z-40 transition-all duration-300 ease-in-out"
+     [class.w-64]="isExpanded"
+     [class.w-16]="!isExpanded"
+     (mouseenter)="onMouseEnter()"
+     (mouseleave)="onMouseLeave()">
+
+  <div class="flex-1 py-2">
+    <ul class="space-y-1">
+      <li>
+        <button class="w-full flex items-center bg-primary text-white p-3 text-left hover:bg-green-700 transition-colors duration-200"
+                [class.gap-6]="isExpanded"
+                [class.justify-center]="!isExpanded"
+                [title]="!isExpanded ? 'Inicio' : ''">
+          <img src="assets/icons/home.svg" alt="Inicio" class="h-5 w-5">
+          <span class="font-medium sidebar-text"
+                [class.hidden]="!isExpanded"
+                [class.opacity-0]="!isExpanded"
+                [class.opacity-100]="isExpanded">Inicio</span>
+        </button>
+      </li>
+
+      <li>
+        <button class="w-full flex items-center text-gray-600 p-3 text-left hover:bg-gray-100 transition-colors duration-200"
+                [class.gap-6]="isExpanded"
+                [class.justify-center]="!isExpanded"
+                [title]="!isExpanded ? 'Contratos' : ''">
+          <img src="assets/icons/hoja.svg" alt="Contratos" class="h-5 w-5">
+          <span class="sidebar-text" n                [class.hidden]="!isExpanded"n                [class.opacity-0]="!isExpanded"n                [class.opacity-100]="isExpanded">Contratos</span>
+        </button>
+      </li>
+
+      <li>
+        <button class="w-full flex items-center text-gray-600 p-3 text-left hover:bg-gray-100 transition-colors duration-200"
+                [class.gap-6]="isExpanded"
+                [class.justify-center]="!isExpanded"
+                [title]="!isExpanded ? 'Acciones' : ''">
+          <img src="assets/icons/tool.svg" alt="Acciones" class="h-5 w-5">
+          <span class="sidebar-text" n                [class.hidden]="!isExpanded"n                [class.opacity-0]="!isExpanded"n                [class.opacity-100]="isExpanded">Acciones</span>
+        </button>
+      </li>
+
+      <li>
+        <button class="w-full flex items-center text-gray-600 p-3 text-left hover:bg-gray-100 transition-colors duration-200"
+                [class.gap-6]="isExpanded"
+                [class.justify-center]="!isExpanded"
+                [title]="!isExpanded ? 'Objetivos' : ''">
+          <img src="assets/icons/star.svg" alt="Objetivos" class="h-5 w-5">
+          <span class="sidebar-text" n                [class.hidden]="!isExpanded"n                [class.opacity-0]="!isExpanded"n                [class.opacity-100]="isExpanded">Objetivos</span>
+        </button>
+      </li>
+
+      <li>
+        <button class="w-full flex items-center text-gray-600 p-3 text-left hover:bg-gray-100 transition-colors duration-200"
+                [class.gap-6]="isExpanded"
+                [class.justify-center]="!isExpanded"
+                [title]="!isExpanded ? 'Herramientas' : ''">
+          <img src="assets/icons/money.svg" alt="Herramientas" class="h-5 w-5">
+          <span class="sidebar-text" n                [class.hidden]="!isExpanded"n                [class.opacity-0]="!isExpanded"n                [class.opacity-100]="isExpanded">Herramientas</span>
+        </button>
+      </li>
+
+      <li>
+        <button class="w-full flex items-center text-gray-600 p-3 text-left hover:bg-gray-100 transition-colors duration-200"
+                [class.gap-6]="isExpanded"
+                [class.justify-center]="!isExpanded"
+                [title]="!isExpanded ? 'Servicios' : ''">
+          <img src="assets/icons/talk.svg" alt="Servicios" class="h-5 w-5">
+          <span class="sidebar-text" n                [class.hidden]="!isExpanded"n                [class.opacity-0]="!isExpanded"n                [class.opacity-100]="isExpanded">Servicios</span>
+        </button>
+      </li>
+    </ul>
+  </div>
+</nav>

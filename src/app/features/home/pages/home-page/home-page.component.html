@@ -1,0 +1,93 @@
+<div class="">
+  <section class="flex flex-col justify-center items-center relative">
+    <div class="flex flex-col gap-4 z-10 my-10">
+      <h2 class="text-center text-2xl font-bold text-white">
+        ¡Tu objetivo ha sido agregado exitosamente!
+      </h2>
+      <p class="text-center text-white">
+        ¡Te hemos enviado un correo con la notificación!
+      </p>
+    </div>
+    <div class="z-10 w-10/12 md:w-auto mx-auto">
+      <app-goal-card></app-goal-card>
+    </div>
+    <img
+      src="assets/images/bg-stars.png"
+      alt="meta"
+      class="w-full h-70 absolute top-0 left-0 object-cover object-center"
+    />
+  </section>
+
+  <section>
+    <div class="text-center mt-8 text-[#3F3F3F] w-11/12 lg:w109/12 mx-auto">
+      <h2 class="text-2xl font-bold">
+        ¡Vamos por esos
+        <span class="text-[#FEA900]"> $6.000.000 </span>
+        para
+        <span class="text-[#FEA900]">Conocer mi sobrino</span>!
+      </h2>
+      <p class="text-gray-500 mt-2 text-md">
+        ¡A través de tus productos y nuestros rendimientos podremos lograrlo!
+      </p>
+      <p class="mt-2 font-bold">
+        Asociá tus productos o adquiere uno nuevo.
+        <img
+          src="assets/images/whatsapp-icon.png"
+          alt="whatsapp"
+          class="inline-block align-middle ml-2"
+          style="height: 24px; width: 24px"
+        />
+      </p>
+    </div>
+
+    <div
+      class="my-10 flex flex-col gap-2 justify-center items-center w-11/12 lg:w-9/12 mx-auto"
+    >
+      @if (loading()) {
+      <div class="flex justify-center items-center h-32">
+        <div
+          class="animate-spin rounded-full h-8 w-8 border-b-2 border-primary"
+        ></div>
+        <span class="ml-2 text-gray-600">Cargando productos...</span>
+      </div>
+      } @else {
+              <p-carousel
+          [value]="products()"
+          [numVisible]="3"
+          [numScroll]="1"
+          [responsiveOptions]="responsiveOptions"
+          [circular]="false"
+          [showIndicators]="false"
+          [showNavigators]="true"
+          class="!w-full"
+        >
+        <ng-template pTemplate="item" let-product>
+          <div class="px-2">
+            <app-product-car
+              [nameProduct]="product.name"
+              [numberProduct]="product.number"
+              [balanceProduct]="product.balance"
+              [detaildProduct]="product.detaild"
+              [logo]="product.logo"
+              [isLastItem]="product.isLastItem"
+              [borderColor]="product.borderColor"
+              [isSelected]="product.isSelected"
+              (selectionChange)="onProductSelection(product, $event)"
+            ></app-product-car>
+          </div>
+        </ng-template>
+      </p-carousel>
+      }
+      <div class="my-10">
+        <button
+          [disabled]="!selectedProduct()"
+          (click)="onAssociateProduct()"
+          class="cursor-pointer text-sm font-bold py-2 px-6 rounded-full uppercase transition-colors duration-200"
+          [class]="selectedProduct() ? 'bg-[#00C83C] text-white hover:bg-[#00b34a]' : 'bg-gray-300 text-gray-600 cursor-not-allowed'"
+        >
+          ASOCIAR A OBJETIVO
+        </button>
+      </div>
+    </div>
+  </section>
+</div>

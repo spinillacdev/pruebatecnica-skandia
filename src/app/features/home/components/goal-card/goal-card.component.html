@@ -1,0 +1,36 @@
+<div class="bg-white py-4 px-8 rounded-lg shadow-lg relative">
+  <section class="gap-4 flex flex-col lg:flex-row justify-between lg:items-center">
+    <div>
+      <h3 class="text-xl font-bold">{{ title }}</h3>
+      <h4 class="text-md font-bold">Categoria: {{ category }}</h4>
+    </div>
+
+    <a href="" class="text-primary font-bold underline">Revisar objetivo</a>
+  </section>
+
+  <section class="grid grid-cols-1 lg:grid-cols-3 gap-10 text-[#3F3F3F] my-4">
+    <div class="col-span-1 flex flex-col gap-1 text-center">
+      <span>En esta fecha:</span>
+      <span class="bg-[#A5D7E1] font-bold rounded-md">{{ goalDate }}</span>
+    </div>
+    <div class="col-span-1 flex flex-col gap-1 text-center">
+      <span>Lograras:</span>
+      <span class="bg-[#FECD72] font-bold rounded-md">{{ targetAmount }}</span>
+    </div>
+    <div class="col-span-1 flex flex-col gap-1 text-center">
+      <span
+        ><i class="fa fa-star text-sm text-orange-300"></i> Ya cuentas
+        con:</span
+      >
+      <span class="bg-[#95DBB7] font-bold rounded-md">{{ currentAmount }}</span>
+    </div>
+  </section>
+
+  <div class="my-15 md:my-10 relative z-10">
+    <a href="" class="text-primary font-bold underline"
+      ><i class="fa-solid fa-circle-check text-sm"></i> ¡Asocia productos para
+      monitorear tu progreso!</a
+    >
+  </div>
+  <img src="assets/images/meta.png" class="h-25 absolute bottom-0 right-0 z-0" />
+</div>

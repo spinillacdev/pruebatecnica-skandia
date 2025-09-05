@@ -1,1 +1,30 @@
 /* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: #00C83C;
+    --gray-secondary: #E2E2E2;
+  }
+}
+
+@layer utilities {
+  .text-primary {
+    color: var(--color-primary);
+  }
+  .text-gray-secondary {
+    color: var(--gray-secondary);
+  }
+  .bg-primary {
+    background-color: var(--color-primary);
+  }
+  .bg-gray-secondary {
+    background-color: var(--gray-secondary);
+  }
+  .border-primary {
+    border-color: var(--color-primary);
+  }
+  .border-gray-secondary {
+    border-color: var(--gray-secondary);
+  }
+}

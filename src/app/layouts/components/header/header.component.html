@@ -1,0 +1,71 @@
+<header class="bg-white shadow-md flex justify-center fixed top-0 left-0 right-0 z-50 w-full">
+  <div class="flex items-center justify-center ml-5">
+    <button
+      class="p-2 rounded-md text-primary hover:text-green-600 hover:bg-green-50 transition-colors duration-200"
+      (click)="toggleSidebar()"
+      aria-label="Alternar menú lateral"
+    >
+      <i class="fas fa-bars text-2xl"></i>
+    </button>
+  </div>
+  <div class="w-10/12 lg:w-11/12 mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+      <a href="https://www.skandia.co/" class="flex items-center justify-center space-x-3">
+        <img
+          src="assets/icons/logo-skandia.svg"
+          alt="Logo de Skandia - Plan Financiero Digital"
+          class="h-5 w-auto"
+        />
+        <span class="hidden md:inline-block h-6 border-l-2 border-black"></span>
+        <h1 class="text-lg text-gray-900 hidden md:block">
+          Plan Financiero Digital
+        </h1>
+      </a>
+
+      <nav
+        class="flex items-center gap-2"
+        role="navigation"
+        aria-label="Navegación principal"
+      >
+        <button
+          class="flex items-center space-x-2 px-3 py-2 rounded-md text-sm font-medium text-primary cursor-pointer"
+          aria-label="Ver perfil de Financial Planner"
+          title="Tu Financial Planner"
+        >
+          <img
+            src="assets/icons/happy.svg"
+            alt="Icono de usuario feliz"
+            class="h-5 w-5"
+          />
+          <span class="hidden md:block">Tu Financial Planner</span>
+        </button>
+
+        <button
+          class="flex items-center space-x-2 px-3 py-2 rounded-md text-sm font-medium text-primary cursor-pointer"
+          aria-label="Gestionar aportes y contribuciones"
+          title="Aportes"
+        >
+          <img
+            src="assets/icons/hand.svg"
+            alt="Icono de mano para aportes"
+            class="h-5 w-5"
+          />
+          <span class="hidden md:block">Aportes</span>
+        </button>
+
+        <button
+          class="flex items-center px-3 py-2 cursor-pointer"
+          aria-label="Abrir centro de ayuda y preguntas frecuentes"
+          title="Centro de Ayuda"
+        >
+          <img
+            src="assets/icons/comp-faq.svg"
+            alt="Icono de ayuda y preguntas frecuentes"
+            class="h-5 w-5"
+          />
+          <span class="sr-only">Ayuda</span>
+        </button>
+      </nav>
+    </div>
+  </div>
+</header>
